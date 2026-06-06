@@ -1,0 +1,116 @@
+body{
+    background-color:#121212;
+    margin: 0;
+   
+    font-family: 'Inter', sans-serif;
+}
+
+
+.body{
+    display: flex;
+    justify-content: space-between;
+    flex-basis:100px;
+    gap:10px;
+    
+    color: white;
+}
+.main-content img{
+    width: 150px;
+    height: 150px;
+    object-fit:cover;
+    color: white;
+    
+}
+.lib-rary{
+    display: flex;
+    flex-direction: column;
+    justify-content:start;
+    width: 300px;
+    padding: 10px;
+    background-color: #535353;
+    border-radius: 8px;
+
+}
+.main-content{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #212121 ;
+    padding: 1rem;
+    border-radius: 8px;
+
+}
+.music-player{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    min-height: 100px;
+    background-color:#1db954;
+    z-index: 5;
+}
+.layout {
+    display: grid;
+    gap: 50px;
+    grid-template-columns: 300px 1fr;
+   
+}
+.cards-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr ;
+    grid-template-rows: 1fr 1fr;
+    gap:15px;
+    padding: 1px;
+    color: white;
+    
+
+}
+.lib-rary > p{
+    display: flex;
+    gap:10px;
+    align-items: center;
+    color: white;
+}
+.lib-rary img{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+.spotify{
+font-size: 50px;
+color: white;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #242424;
+    border-radius: 25px;
+    padding: 5px 10px;
+    width: 400px;
+}
+
+.search-bar input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    font-size: 14px;
+}
+.cut{
+font-size: 30px;
+color: #b3b3b3;
+}
+.fonts{
+color: white;
+font-family: "Google Sans", sans-serif;
+font-optical-sizing: auto;
+}
+.fonts2{
+    color: white;
+}
+
+
+
+
